@@ -8,5 +8,5 @@ spec:
     app: static-app
   ports:
     - port: 80
-      targetPort: 88
+      targetPort: 80
       nodePort: 30007
